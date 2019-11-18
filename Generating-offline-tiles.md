@@ -10,5 +10,12 @@ Mapbox restricts maximum tile count of 6.000 tiles. Berlin already has around 18
 
 #### Build mapbox-gl-native
 * git clone https://github.com/mapbox/mapbox-gl-native
-* make
+* make offline
 * uncomment -Werror flag if needed (so warnings will not be handled as errors)
+* go into build/\<os\>/Debug/ and execute ./mbgl-offline --help for help
+
+### Generate example offline database for germany (z [8-14])
+Style is specified by tile server itself.
+
+`./mbgl-offline --style http://localhost:8080/styles/klokantech-basic/style.json -o output.db --north=5.98865807458 --west=47.3024876979 --south=15.0169958839 --east=54.983104153 --minZoom=8 --maxZoom=14 --output mapcache.db`
+ 
