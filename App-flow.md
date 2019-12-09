@@ -6,9 +6,10 @@ On the first app launch the user starts in the Plan segment. After an route was 
 The Plan segment consists out of the four following parts **Start**, **Route Preferences**, **Route Selection**, **Route Preview**, where it is still debatable if Route Selection is needed.   
 
 #### Start
-
-#### Route Selection
-
-#### Route Selection
-
-#### Route Preview
+[[images/start.png]]
+#### Route rreferences
+[[images/route-preferences]]
+#### Route selection
+[[images/route-selection]]
+#### Route preview
+[[images/route-preview]]
