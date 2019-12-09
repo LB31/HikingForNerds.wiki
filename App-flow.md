@@ -8,8 +8,8 @@ The Plan segment consists out of the four following parts **Start**, **Route Pre
 #### Start
 [[images/start.png]]
 #### Route rreferences
-[[images/route-preferences]]
+[[images/route-preferences.png]]
 #### Route selection
-[[images/route-selection]]
+[[images/route-selection.png]]
 #### Route preview
-[[images/route-preview]]
+[[images/route-preview.png]]
