@@ -38,11 +38,12 @@ This segment is responsible for displaying the currently active route and making
 #### Main
 The main page of route is also the main page of the application on which the user will probably spend most of it's time. After planning the user can now navigate himself along the route. Also options like altitude charts and additional information to poi's are avaiable here.
 
-When selecting the history button the user will be redirected to the Route - History page.
+:warning: Change happend here. This button should be displayed on the Plan page. 
+When selecting the history button the user will be redirected to the Route - Routes page.
 [[images/route.jpg]]
 
-#### History
-The History page logs all previous and currently active routes for the user to investigate. The same list item view form "Plan - Route Selection" can be recycled here. Additionally there are features like downloading an app and date information.
+#### Routes
+The Routes page logs all previous and currently active routes for the user to investigate. The same list item view form "Plan - Route Selection" can be recycled here. Additionally there are features like downloading an app and date information.
 [[images/route-history.jpg]]
 
 ### Settings
