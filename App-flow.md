@@ -5,7 +5,7 @@ On the first app launch the user starts in the Plan segment. After an route was 
 ### Plan
 The Plan segment consists out of the four following parts: **Start**, **Route Preferences**, **Route Selection**, **Route Preview**, where it is still debatable if Route Selection is needed. The Plan segment can be accessed through the bottom bar.
 
-#### Main
+#### Location Specification
 After the splash screen the Plan - Main part of the app is shown which guides the user to plan a new route.
 When the user set his starting point by pressing the GO button he is redirected to Route Preferences.
 [[images/start.png]]
