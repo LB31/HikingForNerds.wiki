@@ -3,7 +3,7 @@ The app should consists out of three parts. These parts are **Plan**, **Route** 
 On the first app launch the user starts in the Plan segment. After an route was successfully planned, the app launches on every restart on the Route segment with the last planned route, except when the route has been completed then the app lauches again in the plan segment.
 
 ### Setup
-The Setup segment consists out of the four following parts: **Start**, **Route Preferences**, **Route Selection**, **Route Preview**, where it is still debatable if Route Selection is needed. The Plan segment can be accessed through the bottom bar.
+The Setup segment consists out of the four following parts: **Location Selection**, **Route Preferences**, **Route List**, **Route Preview**, where it is still debatable if Route Selection is needed. The Plan segment can be accessed through the bottom bar.
 
 #### Location Selection
 After the splash screen the Plan - Main part of the app is shown which guides the user to plan a new route.
