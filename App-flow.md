@@ -32,10 +32,6 @@ On this page the user has the oportunity to look at each route individually.
 After pressing the GO button the route is set and the user gets redirected to the Route segment.
 [[images/route-preview.jpg]]
 
-### History
-The History page logs all previous and currently active routes for the user to investigate. The same list item view form "Plan - Route Selection" can be recycled here. Additionally there are features like downloading an app and date information.
-[[images/route-history.jpg]]
-
 ### Map
 This segment is responsible for displaying the currently active route and making the user a history of all his previous routes available. The Route segment can be accessed through the bottom bar.
 
@@ -45,6 +41,10 @@ The main page of route is also the main page of the application on which the use
 :warning: Change happend here. This button should be displayed on the Plan page. 
 When selecting the history button the user will be redirected to the Route - Routes page.
 [[images/route.jpg]]
+
+### History
+The History page logs all previous and currently active routes for the user to investigate. The same list item view form "Plan - Route Selection" can be recycled here. Additionally there are features like downloading an app and date information.
+[[images/route-history.jpg]]
 
 ### More
 Contains information for the user like stored offline data, clear history and additional help instructions for using the app.
